@@ -65,7 +65,7 @@ def test_decimal_sizes_keep_every_row_once():
 
 
 def test_decimal_product_near_integer():
-    X, y = make_dataset()
+    X, _ = make_dataset()
     split = stratified_train_conf_test_split(
         X[:100], np.arange(100) % 2, train_size=0.29, conf_size=0.31, test_size=0.40
     )
